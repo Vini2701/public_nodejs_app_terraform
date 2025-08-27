@@ -1,0 +1,21 @@
+# Local Terraform directories
+.terraform/
+terraform-provider-azurerm_v3.117.1_x5.exe
+# Terraform state files (often contain sensitive info)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI config
+.terraformrc
+terraform.rc
+
+# DO NOT ignore this file: commit .terraform.lock.hcl to lock provider versions
